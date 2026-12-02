@@ -38,6 +38,7 @@ class zomatoAdmin(admin.ModelAdmin):
 
     admin.site.register(zomato,zomatoAdmin)
 ```
+```
 from django.db import models
 from django.contrib import admin
 
