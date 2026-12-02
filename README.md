@@ -51,19 +51,10 @@ class zomato(models.model):
     address = models.charField(max_length=255)
     location = models.charField(max_length=100)
 
-    ````    
+    ```
+
 # OUTPUT
 
-<<<<<<< HEAD
-![alt text](<ex 2.jpeg>)
-=======
-
-
-
-
-[![alt text](<../../ex 2.jpeg>)](https://github.com/Thaslimabanu-V/ORM/blob/main/ex%202.jpeg)
->>>>>>> f0732d2186f3ca75bef9201493a6360db3cccfa5
-
-
+Web/ORM/ex 2.jpeg
 # RESULT
 Thus the program for creating a database using ORM hass been executed successfully
