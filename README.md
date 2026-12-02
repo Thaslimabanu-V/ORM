@@ -38,6 +38,7 @@ class zomatoAdmin(admin.ModelAdmin):
 
     admin.site.register(zomato,zomatoAdmin)
 ```
+```
 from django.db import models
 from django.contrib import admin
 
@@ -53,7 +54,15 @@ class zomato(models.model):
     ````    
 # OUTPUT
 
+<<<<<<< HEAD
 ![alt text](<ex 2.jpeg>)
+=======
+
+
+
+
+[![alt text](<../../ex 2.jpeg>)](https://github.com/Thaslimabanu-V/ORM/blob/main/ex%202.jpeg)
+>>>>>>> f0732d2186f3ca75bef9201493a6360db3cccfa5
 
 
 # RESULT
