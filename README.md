@@ -55,6 +55,7 @@ class zomato(models.model):
 
 # OUTPUT
 
-Web/ORM/ex 2.jpeg
+ex 2.jpeg
+
 # RESULT
 Thus the program for creating a database using ORM hass been executed successfully
