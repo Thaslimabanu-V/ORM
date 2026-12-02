@@ -53,7 +53,7 @@ class zomato(models.model):
     ````    
 # OUTPUT
 
-![alt text](<../../ex 2.jpeg>)
+![alt text](<ex 2.jpeg>)
 
 
 # RESULT
